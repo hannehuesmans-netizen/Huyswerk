@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huyswerk</title>
+<link rel="manifest" href="manifest.webmanifest?v=1">
+<link rel="icon" href="icon-a-192.png">
+<link rel="apple-touch-icon" href="icon-a-180.png">
+<meta name="apple-mobile-web-app-title" content="Huyswerk">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#2f6496">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;font:17px system-ui,sans-serif;background:#2f6496;color:#fff;text-align:center}img{width:96px;border-radius:22px}a{color:#fff;font-weight:700}</style>
+</head>
+<body>
+<div><img src="icon-a-192.png" alt=""><p>Zet Huyswerk op je startscherm via het menu van je browser.</p><p><a id="go" href="https://claude.ai/artifact/R7qiNEJQVM1LT8BEjv6dfL">Of open de app nu</a></p></div>
+<script>
+// Alleen doorsturen als de pagina vanaf het startscherm-icoon opent (of met #go).
+// In de gewone browser blijft ze staan, zodat je het icoon kunt toevoegen.
+var standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+if(standalone||location.hash==='#go')location.replace(document.getElementById('go').href);
+</script>
+</body>
+</html>
